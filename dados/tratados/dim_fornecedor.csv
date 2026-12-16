@@ -1,0 +1,5 @@
+fornecedor_id,fornecedor_nome,marca,lead_time_medio,lead_time_desvio,lead_time_min,lead_time_max
+SUP0001,Supplier 1,BRAND_A,40,6.7,30,70
+SUP0002,Supplier 2,BRAND_D,60,9.2,45,100
+SUP0003,Supplier 3,BRAND_C,50,10,30,90
+SUP0004,Supplier 4,BRAND_B,60,11.7,50,120
