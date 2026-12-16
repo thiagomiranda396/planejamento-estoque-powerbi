@@ -4,6 +4,15 @@ Dashboard de planejamento de estoque para uma revenda de pneus, feito com Postgr
 
 ![Visão geral do estoque](imagens/01-visao-geral.png)
 
+## Dashboard interativo
+
+👉 [Acessar o dashboard interativo no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMDJmOTZkMTMtZDNiMC00NGE5LWIxM2ItNGQzMTJmMGYyZGMwIiwidCI6Ijc5ODQ4YTQzLTY3YjctNGYxNC05OWEwLWViOGRkZDkzMjFiNyJ9)
+
+O dashboard tem três páginas (visão geral, ruptura e excesso, sugestão de reposição) e permite filtrar por:
+
+- Classe ABC
+- Fornecedor
+
 ## Problema
 
 Um analista de compras precisa decidir o que comprar e o que segurar. Sem uma visão de cobertura e ponto de reposição, a empresa compra demais o que já sobra e deixa faltar o que vende.
